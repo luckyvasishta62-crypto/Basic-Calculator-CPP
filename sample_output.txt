@@ -1,0 +1,25 @@
+========== BASIC CALCULATOR ==========
+1. Addition (+)
+2. Subtraction (-)
+3. Multiplication (*)
+4. Division (/)
+5. Modulus (%)
+6. Exit
+======================================
+Enter your choice: 1
+Enter first number: 20
+Enter second number: 10
+Result: 30
+
+Enter your choice: 4
+Enter first number: 20
+Enter second number: 0
+Error: Division by zero is not allowed!
+
+Enter your choice: 5
+Enter first number: 17
+Enter second number: 5
+Result: 2
+
+Enter your choice: 6
+Thank you for using Calculator!
